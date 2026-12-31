@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/DevHatRo/terraform-hcloud-networking/compare/0.1.2...0.1.3) (2026-12-31)
+
+
+### Miscellaneous
+
+* remove dependabot ([c954175](https://github.com/DevHatRo/terraform-hcloud-networking/commit/c95417536dafadf3cd01617efe2b28df746db9f3))
+
 ## [0.1.2](https://github.com/DevHatRo/terraform-hcloud-networking/compare/0.1.1...0.1.2) (2026-11-25)
 
 
